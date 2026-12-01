@@ -8,8 +8,8 @@
 </p>
 
 <p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=connxcting" alt="connxcting" />
+  <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank" rel="noreferrer">
+    <img src="https://github-profile-trophy.vercel.app/?username=connxcting&theme=dark&no-frame=true" alt="connxcting" />
   </a>
 </p>
 
