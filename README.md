@@ -34,15 +34,14 @@ I'm building a career at the intersection of **cybersecurity** and **software en
 ### Featured Projects
 
 - **[my-new-project](https://github.com/Connxcting/my-new-project)** — Starter project demonstrating [describe in one sentence: what it does + which security/engineering concept it shows].
-- **[Project Name](https://github.com/Connxcting/REPO_NAME)** — *Placeholder — replace with your next repo.*
-- **[Project Name](https://github.com/Connxcting/REPO_NAME)** — *Placeholder — replace with your next repo.*
+
 
 ---
 
 ### Certifications & Credentials
 
 - 🔄 **IBM Cybersecurity Analyst** — *in progress*
-- *(Add completed certs here with issue dates and verification links)*
+
 
 ---
 
