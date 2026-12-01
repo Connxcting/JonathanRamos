@@ -1,49 +1,58 @@
-<h1 align="center">Hi 👋, I'm Jonathan Ramos</h1>
-<h3 align="center">Cybersecurity Enthusiast • Software Engineering (secure by design)</h3>
+<h1 align="center">Jonathan Ramos</h1>
+<h3 align="center">Cybersecurity Analyst in Training • Software Engineering (Secure by Design)</h3>
 
-<img align="right" alt="Coding" width="400" src="https://userimages.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=connxcting&label=Profile%20views&color=0e75b6&style=flat" alt="connxcting" />
+<p align="center">
+  <a href="https://sites.google.com/view/jonathanrubenramos-eportfolio"><img src="https://img.shields.io/badge/Portfolio-Google%20Sites-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jonathan-ramos-jrr1993/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/c/keepitsimplesoldier"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://github.com/Connxcting"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank" rel="noreferrer">
-    <img src="https://github-profile-trophy.vercel.app/?username=connxcting&theme=nord" />
-  </a>
-</p>
+---
 
-<hr/>
+### About
 
-<ul>
-  <li>🔭 <b>Currently working on:</b> IBM Cybersecurity Analyst Exam</li>
-  <li>🌱 <b>Currently learning:</b> Software Engineering (Python + secure development habits)</li>
-  <li>🛠️ <b>Building proof-of-learning:</b> small, documented projects with reproducible setup and pinned dependencies</li>
-  <li>📌 <b>Projects:</b>
-    <a href="YOUR_GITHUB_REPO_LINK_HERE" target="_blank">My GitHub Projects</a>
-    (plus my ePortfolio below)
-  </li>
-</ul>
+I'm building a career at the intersection of **cybersecurity** and **software engineering**, with a focus on secure-by-design development. Rather than listing buzzwords, this profile documents what I'm actually learning and shipping—each project includes reproducible setup, pinned dependencies, and a written README so you can verify the work yourself.
 
-<p>
-  🔗 Portfolio:
-  <a href="https://sites.google.com/view/jonathanrubenramos-eportfolio" target="_blank">Google Sites ePortfolio</a>
-</p>
+**Currently:**
+- 📚 Studying for the **IBM Cybersecurity Analyst** certificate
+- 🐍 Building Python projects with secure coding practices (input validation, dependency pinning, least privilege)
+- 🧪 Documenting each project as proof-of-learning, not just a code dump
 
-<p>
-  ⚡ <b>Fun fact:</b> Reggie Jackson struck out 2,600 times (MLB record) but is still remembered for his homeruns—Thomas Edison ran 1,000 failed experiments before the lightbulb, yet history remembers the breakthrough.
-</p>
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/jonathan-ramos-jrr1993/" target="_blank" rel="noreferrer">
-    <img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://www.youtube.com/c/keepitsimplesoldier" target="_blank" rel="noreferrer">
-    <img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
-      alt="YouTube" height="30" width="40" />
-  </a>
+### Focus Areas
+
+| Area | What I'm Practicing |
+|---|---|
+| **Cybersecurity** | Threat modeling, vulnerability assessment, incident response fundamentals |
+| **Software Engineering** | Python, version control (Git), reproducible environments, secure SDLC |
+| **Documentation** | READMEs that let a stranger clone, run, and verify the project |
+
+---
+
+### Featured Projects
+
+- **[my-new-project](https://github.com/Connxcting/my-new-project)** — Starter project demonstrating [describe in one sentence: what it does + which security/engineering concept it shows].
+- **[Project Name](https://github.com/Connxcting/REPO_NAME)** — *Placeholder — replace with your next repo.*
+- **[Project Name](https://github.com/Connxcting/REPO_NAME)** — *Placeholder — replace with your next repo.*
+
+---
+
+### Certifications & Credentials
+
+- 🔄 **IBM Cybersecurity Analyst** — *in progress*
+- *(Add completed certs here with issue dates and verification links)*
+
+---
+
+### Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/jonathan-ramos-jrr1993/)
+- 🌐 [ePortfolio](https://sites.google.com/view/jonathanrubenramos-eportfolio)
+- 📺 [YouTube — Keep It Simple Soldier](https://www.youtube.com/c/keepitsimplesoldier)
+- 📁 [All repositories](https://github.com/Connxcting)
+
+<p align="center">
+  <em>"History remembers the breakthrough—but the work is in the iterations."</em>
 </p>
