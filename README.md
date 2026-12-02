@@ -1,5 +1,5 @@
 <h1 align="center">Jonathan Ramos</h1>
-<h3 align="center">Cybersecurity Analyst in Training • Software Engineering (Secure by Design)</h3>
+<h3 align="center">Cybersecurity Analyst in Training • Software Engineering </h3>
 
 <p align="center">
   <a href="https://sites.google.com/view/jonathanrubenramos-eportfolio"><img src="https://img.shields.io/badge/Portfolio-Google%20Sites-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Portfolio" /></a>
@@ -33,7 +33,7 @@ I'm building a career at the intersection of **cybersecurity** and **software en
 
 ### Featured Projects
 
-- **[my-new-project](https://github.com/Connxcting/my-new-project)** — Starter project demonstrating [describe in one sentence: what it does + which security/engineering concept it shows].
+- **[my-new-project](https://github.com/Connxcting/my-new-project)** — Starter project demonstrating
 
 
 ---
